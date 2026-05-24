@@ -1,0 +1,24 @@
+## Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+## Virtual environments
+.venv/
+venv/
+ENV/
+
+## Jupyter
+.ipynb_checkpoints/
+
+## IDE/editor
+.vscode/
+
+## OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Local env files
+.env
+.env.*
