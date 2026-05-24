@@ -73,7 +73,7 @@ Supporting charts:
 ```bash
 python -m venv .venv
 # Windows:
-.venv\\Scripts\\activate
+.venv\Scripts\activate
 
 pip install -r requirements.txt
 jupyter lab
