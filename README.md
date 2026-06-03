@@ -37,7 +37,7 @@ End-to-end A/B testing analysis in Python to measure whether showing **ads** inc
 - When (day/time) does ad impact look strongest?
 - How does conversion behave by ad exposure level?
 
-## Approach (What’s in the Notebook)
+## Approach (What's in the Notebook)
 
 1. **Data QA**: schema, null checks, basic sanity checks
 2. **SRM detection**: chi-square test on group assignment
@@ -108,5 +108,4 @@ ab-testing-marketing-analysis/
 
 ## Author
 
-Ritinder Kaur
-
+**Ritinder Kaur** · [GitHub](https://github.com/ritscode17)
